@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/flashview.link.ico",
     "slug": "flash-view-application-server",
     "status": "up",
-    "uptime": "99.94%",
+    "uptime": "99.95%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1203,
-    "timeDay": 2264,
-    "timeWeek": 1915,
-    "timeMonth": 1875,
-    "timeYear": 1318,
+    "time": 1206,
+    "timeDay": 2335,
+    "timeWeek": 1878,
+    "timeMonth": 1885,
+    "timeYear": 1323,
     "dailyMinutesDown": {
       "2026-02-20": 218
     }
